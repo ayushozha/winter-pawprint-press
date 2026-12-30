@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pawprint Press</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="split"><h2>✿ Pawprint Press</h2><button id="download">Save experiment ↓</button></header>
+<main><div>
+<small>DONATION EXPERIMENT &nbsp; / &nbsp; DEMO</small><h1>Find the right ask.</h1>
+<p>Compare appeals shown to similar audiences. Edit the sample counts to use your own results.</p>
+<div class="grid"><strong>Gift in USD</strong><strong>Views</strong><strong>Gifts</strong><strong>Per 100 views</strong></div>
+<div id="rows"></div>
+<p id="tip" role="status"></p>
+<div class="flex"><button id="next">Add a test round</button><button id="reset">Reset</button></div>
+<label>Pet name<input id="pet" maxlength="14" value="Nori"></label>
+<label>Campaign address<input id="link" maxlength="38" value="example.org/help-nori"></label>
+</div><aside><div id="poster"></div><button class="primary" id="save">Download appeal as SVG ↓</button></aside></main>
+<footer>Expected gross donations per 100 views exclude fees. No payments are taken. Sample data carry a 5% prior conversion rate with the weight of 20 views.</footer>
+</body></html>
